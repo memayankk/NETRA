@@ -1,6 +1,6 @@
 # NETRA — AI-Powered Criminal Network Analysis System
 
-NETRA — ** AI-Powered Criminal Network Analysis System**. The prototype uses synthetic/demo investigation data.
+NETRA — **AI-Powered Criminal Network Analysis System**. The prototype uses synthetic/demo investigation data.
 
 ## Current capabilities
 - Secure investigator login (demo authentication) with role field
