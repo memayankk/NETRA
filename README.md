@@ -1,6 +1,6 @@
-# NETRA — SIH26189 Internal Final Prototype
+# NETRA — AI-Powered Criminal Network Analysis System
 
-NETRA is a presentation-ready prototype for **SIH26189 — AI-Powered Criminal Network Analysis System**. The prototype uses synthetic/demo investigation data.
+NETRA — ** AI-Powered Criminal Network Analysis System**. The prototype uses synthetic/demo investigation data.
 
 ## Current capabilities
 - Secure investigator login (demo authentication) with role field
